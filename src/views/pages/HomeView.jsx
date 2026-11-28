@@ -37,10 +37,28 @@ export default function HomeView() {
   return (
     <main>
       {/* =====================================================================
-          SECTION 1 : BANDEAU PRINCIPAL (HERO) — Unique H1 de la page
+          SECTION 1 : BANDEAU PRINCIPAL (HERO AVEC VIDÉO BANNIÈRE) — Unique H1
          ===================================================================== */}
-      <section id="hero" className="bg-[#F8FAFC] border-b border-[#E2E8F0] py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="hero" className="bg-[#F8FAFC] border-b border-[#E2E8F0] py-12 md:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          {/* Vidéo Bannière Officielle en tête d'accueil */}
+          <div className="bg-[#0A2E5C] rounded-2xl p-2 sm:p-3 border border-[#1273C4]/30 shadow-lg">
+            <div className="relative rounded-xl overflow-hidden bg-[#0A2E5C] aspect-video max-h-[460px] w-full mx-auto">
+              <video
+                src={ACADEMY_IDENTITY.media.bannerVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                className="w-full h-full object-cover"
+                aria-label="Bannière vidéo officielle Digital Kartel Academy — Formation, Coaching, Accompagnement, Marketing Digital, Entrepreneuriat Web"
+              >
+                Votre navigateur ne prend pas en charge la lecture de vidéos HTML5.
+              </video>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0A2E5C]/10 border border-[#0A2E5C]/20 text-xs font-bold uppercase tracking-wider text-[#0A2E5C]">
@@ -48,32 +66,38 @@ export default function HomeView() {
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0A2E5C] tracking-tight leading-[1.15]">
-                Boostez votre carrière digitale grâce à nos formations pratiques en 3 mois
+                Boostez votre carrière digitale grâce à des formations de courte et de longue durée
               </h1>
 
               <p className="text-base sm:text-lg text-[#475569] leading-relaxed max-w-2xl">
-                Développez des compétences directement rentables sur le web avec{' '}
-                <strong className="text-[#0F172A]">{TRAINING_MODALITIES.breakdown}</strong> au sein de
-                nos centres de <strong className="text-[#0F172A]">Yaoundé</strong> et{' '}
+                Développez des compétences directement{' '}
+                <strong className="text-[#0F172A]">
+                  monétisables en alliant la théorie et la pratique
+                </strong>
+                , avec un{' '}
+                <strong className="text-[#0F172A]">
+                  stage de perfectionnement garanti Web et Digital
+                </strong>{' '}
+                au sein de nos centres de <strong className="text-[#0F172A]">Yaoundé</strong> et{' '}
                 <strong className="text-[#0F172A]">Douala</strong>.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-sm font-medium text-[#0F172A]">
                 <div className="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-[#E2E8F0]">
                   <Clock className="w-4 h-4 text-[#1273C4] shrink-0" aria-hidden="true" />
-                  <span>Durée : {TRAINING_MODALITIES.totalDuration} (Stage garanti)</span>
+                  <span>{TRAINING_MODALITIES.totalDuration}</span>
                 </div>
                 <div className="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-[#E2E8F0]">
                   <Calendar className="w-4 h-4 text-[#1273C4] shrink-0" aria-hidden="true" />
-                  <span>Rythme : {TRAINING_MODALITIES.pace}</span>
+                  <span>{TRAINING_MODALITIES.pace}</span>
                 </div>
                 <div className="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-[#E2E8F0]">
                   <CreditCard className="w-4 h-4 text-[#1273C4] shrink-0" aria-hidden="true" />
-                  <span>Tarif : {TRAINING_MODALITIES.tuitionFee} (1 à 3 tranches)</span>
+                  <span>{TRAINING_MODALITIES.tuitionFee}</span>
                 </div>
                 <div className="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-[#E2E8F0]">
                   <CheckCircle2 className="w-4 h-4 text-[#1273C4] shrink-0" aria-hidden="true" />
-                  <span>Carte VISA prépayée &amp; T-shirt offerts</span>
+                  <span>Stage de perfectionnement garanti Web &amp; Digital</span>
                 </div>
               </div>
 
@@ -102,9 +126,7 @@ export default function HomeView() {
                 />
                 <div className="px-2 py-1 flex items-center justify-between text-xs font-semibold text-[#0A2E5C]">
                   <span>{ACADEMY_IDENTITY.slogans.method}</span>
-                  <span className="text-[#1273C4]">
-                    Inscription : {TRAINING_MODALITIES.registrationFee}
-                  </span>
+                  <span className="text-[#1273C4]">{TRAINING_MODALITIES.sessionDuration}</span>
                 </div>
               </div>
             </div>
@@ -132,19 +154,19 @@ export default function HomeView() {
           <div className="bg-[#0A2E5C] text-white rounded-2xl p-6 sm:p-8 border border-[#1273C4]/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
               <span className="inline-block bg-[#1273C4] text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-                Fonctionnement &amp; Tarif Officiel
+                Fonctionnement &amp; Modalités
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-white">
-                Cursus complet à {TRAINING_MODALITIES.tuitionFee} (+{' '}
-                {TRAINING_MODALITIES.registrationFee} d’inscription)
+                {TRAINING_MODALITIES.scheduleHeadline}
               </h3>
               <p className="text-sm text-slate-200 leading-relaxed">
-                {TRAINING_MODALITIES.paymentInstallments} ({TRAINING_MODALITIES.paymentNote}) •{' '}
-                {TRAINING_MODALITIES.pace} ({TRAINING_MODALITIES.sessionDuration}).
+                <strong>{TRAINING_MODALITIES.tuitionFee}</strong> • Stage de perfectionnement
+                garanti Web et Digital • {TRAINING_MODALITIES.paymentInstallments} (
+                {TRAINING_MODALITIES.paymentNote})
               </p>
             </div>
             <CTAButton to="/services" variant="outlineLight" className="shrink-0">
-              Détail des services et tarifs
+              Détail des services et modalités
             </CTAButton>
           </div>
         </div>

@@ -6,7 +6,7 @@ export const INITIAL_CONTACT_FORM = {
   fullName: '',
   phone: '',
   city: 'Yaoundé — Total Ngousso (En face boulangerie MONIKA)',
-  module: 'Cursus Complet (Tous les modules — 99 000 F CFA)',
+  module: 'Cursus Complet (Tous les modules)',
   message: '',
 };
 
@@ -19,7 +19,7 @@ export const AVAILABLE_CITIES = [
 ];
 
 export const AVAILABLE_MODULE_CHOICES = [
-  'Cursus Complet (Tous les modules — 99 000 F CFA)',
+  'Cursus Complet (Tous les modules)',
   ...TRAINING_MODULES.map((m) => m.title),
 ];
 

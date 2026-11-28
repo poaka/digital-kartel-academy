@@ -5,7 +5,14 @@ import flyerMain from '@assets/flyer/falayer 1.jpeg';
 import flyerBlue from '@assets/flyer/flayer bleu.jpeg';
 import photoStudio1 from '@assets/photos/girl image1.jpeg';
 import photoStudio2 from '@assets/photos/girl image2.jpeg';
+import imgMarketingDigital from '@assets/photos/marketing digital.jpeg';
+import imgCommunityManagement from '@assets/photos/Community Management.jpeg';
+import imgEcommerce from '@assets/photos/E-commerce.jpeg';
+import imgCreationContenu from '@assets/photos/creation de contenu.jpeg';
+import imgMontageVideo from '@assets/photos/montage video.jpeg';
+import imgEntrepreneuriatWeb from '@assets/photos/entreprenariat web.jpeg';
 import promoVideo from '@assets/videos/video1.mp4';
+import bannerVideo from '@assets/videos/bannier pub.mp4';
 
 export const ACADEMY_IDENTITY = {
   name: 'Digital Kartel Academy',
@@ -19,7 +26,7 @@ export const ACADEMY_IDENTITY = {
     opportunity: "La meilleure opportunité pour réussir, c'est celle que vous créez en ligne.",
   },
   description:
-    "Digital Kartel Academy vous forme de manière concrète aux métiers du web en 3 mois (2 mois de théorie et pratique suivis d'un mois de stage garanti) pour transformer vos compétences numériques en opportunités professionnelles.",
+    "Digital Kartel Academy vous propose des formations de courte et de longue durée aux métiers du web, directement monétisables en alliant la théorie et la pratique, avec un planning à votre convenance (cours du jour et du soir 100 % personnalisés) et un stage de perfectionnement garanti Web et Digital.",
   media: {
     logo: logoImage,
     flyerMain,
@@ -27,21 +34,22 @@ export const ACADEMY_IDENTITY = {
     photoStudio1,
     photoStudio2,
     promoVideo,
+    bannerVideo,
   },
 };
 
 // Balises SEO uniques (<title> et <meta name="description">) orientées bénéfices client pour chaque page
 export const PAGE_SEO_CONFIG = {
   home: {
-    title: 'Digital Kartel Academy | Formation Pratique aux Métiers du Digital (3 Mois)',
+    title: 'Digital Kartel Academy | Formations de Courte et de Longue Durée aux Métiers du Digital',
     description:
-      'Boostez votre carrière digitale en 3 mois avec Digital Kartel Academy à Yaoundé et Douala : 2 mois de pratique + 1 mois de stage garanti, carte VISA prépayée et t-shirt offerts.',
+      'Maîtrisez le digital à moindre coût avec Digital Kartel Academy à Yaoundé et Douala : formations de courte et de longue durée, cours du jour et du soir 100 % personnalisés, stage de perfectionnement garanti Web et Digital.',
     canonicalPath: '/',
   },
   services: {
-    title: 'Nos 8 Modules de Formation Pratique & Tarifs | Digital Kartel Academy',
+    title: 'Nos 8 Modules de Formation Pratique & Modalités | Digital Kartel Academy',
     description:
-      'Formez-vous en Marketing Digital, Community Management, E-Commerce, Création de Contenus, Montage Vidéo, Graphisme, Entrepreneuriat Web et SEO. Cursus de 3 mois à 99 000 F CFA.',
+      'Maîtrisez le digital à moindre coût : Marketing Digital, Community Management, E-Commerce, Création de Contenus, Montage Vidéo, Graphisme, Entrepreneuriat Web et SEO. Planning à votre convenance, cours du jour et du soir 100 % personnalisés.',
     canonicalPath: '/services',
   },
   about: {
@@ -71,16 +79,20 @@ export const TRAINING_MODULES = [
     number: '01',
     title: 'Marketing Digital (et Publicité en ligne)',
     iconName: 'Megaphone',
+    image: imgMarketingDigital,
+    imageAlt: 'Formation pratique en Marketing Digital et Publicité en ligne — Digital Kartel Academy',
     shortDesc:
       "Maîtrisez les stratégies d'acquisition digitale et le pilotage de campagnes publicitaires ciblées sur internet.",
     clientBenefit:
-      'Attirer régulièrement de nouveaux clients qualifiés et rentabiliser vos budgets publicitaires.',
+      'Attirer régulièrement de nouveaux clients qualifiés grâce à une compétence monétisable en alliant la théorie et la pratique.',
   },
   {
     id: 'community-management',
     number: '02',
     title: 'Community Management',
     iconName: 'Users',
+    image: imgCommunityManagement,
+    imageAlt: 'Formation pratique en Community Management et gestion des réseaux sociaux — Digital Kartel Academy',
     shortDesc:
       'Créez, planifiez et animez professionnellement des pages sur les réseaux sociaux pour les entreprises et les marques.',
     clientBenefit:
@@ -91,6 +103,8 @@ export const TRAINING_MODULES = [
     number: '03',
     title: 'E-Commerce',
     iconName: 'ShoppingCart',
+    image: imgEcommerce,
+    imageAlt: 'Formation pratique en E-Commerce et vente en ligne — Digital Kartel Academy',
     shortDesc:
       'Mettez en place et gérez une activité de vente en ligne complète, de la présentation des produits au suivi des commandes.',
     clientBenefit:
@@ -101,6 +115,8 @@ export const TRAINING_MODULES = [
     number: '04',
     title: 'Création de Contenus',
     iconName: 'PenTool',
+    image: imgCreationContenu,
+    imageAlt: 'Formation pratique en Création de Contenus digitaux — Digital Kartel Academy',
     shortDesc:
       'Concevez des publications écrites, visuelles et multimédias adaptées aux attentes de votre audience cible.',
     clientBenefit:
@@ -111,6 +127,8 @@ export const TRAINING_MODULES = [
     number: '05',
     title: 'Montage Vidéo',
     iconName: 'Film',
+    image: imgMontageVideo,
+    imageAlt: 'Formation pratique en Montage Vidéo professionnel sur ordinateur — Digital Kartel Academy',
     shortDesc:
       'Réalisez et montez sur ordinateur des vidéos promotionnelles dynamiques destinées aux réseaux sociaux et campagnes web.',
     clientBenefit:
@@ -121,6 +139,8 @@ export const TRAINING_MODULES = [
     number: '06',
     title: 'Graphisme',
     iconName: 'Palette',
+    image: photoStudio1,
+    imageAlt: 'Formation pratique en Graphisme et création de supports visuels — Digital Kartel Academy',
     shortDesc:
       'Réalisez des supports visuels professionnels : affiches promotionnelles, visuels réseaux sociaux et identités graphiques.',
     clientBenefit:
@@ -131,16 +151,20 @@ export const TRAINING_MODULES = [
     number: '07',
     title: 'Entrepreneuriat Web',
     iconName: 'TrendingUp',
+    image: imgEntrepreneuriatWeb,
+    imageAlt: 'Formation pratique en Entrepreneuriat Web et création de business en ligne — Digital Kartel Academy',
     shortDesc:
       'Structurez votre projet numérique, positionnez votre offre de services et développez des revenus grâce au digital.',
     clientBenefit:
-      'Lancer votre activité en ligne avec un accompagnement de projet concret pendant votre mois de stage.',
+      'Lancer votre activité en ligne avec un accompagnement concret lors de votre stage de perfectionnement garanti Web et Digital.',
   },
   {
     id: 'referencement-naturel-seo',
     number: '08',
     title: 'Référencement Naturel (SEO)',
     iconName: 'Search',
+    image: photoStudio2,
+    imageAlt: 'Formation pratique en Référencement Naturel (SEO) — Digital Kartel Academy',
     shortDesc:
       'Optimisez la structure et les contenus d’un site web pour améliorer son positionnement sur les moteurs de recherche.',
     clientBenefit:
@@ -149,14 +173,15 @@ export const TRAINING_MODULES = [
 ];
 
 export const TRAINING_MODALITIES = {
-  totalDuration: '3 mois',
-  breakdown: '2 mois de théorie et pratique + 1 mois de stage / accompagnement projet',
-  pace: '2 à 3 séances par semaine',
-  sessionDuration: '2h30 à 3h par séance',
+  totalDuration: 'Formations de courte et de longue durée',
+  breakdown: 'un apprentissage monétisable en alliant la théorie et la pratique, suivi d’un stage de perfectionnement garanti Web et Digital',
+  scheduleHeadline: 'DKA, c’est un planning à votre convenance : cours du jour et du soir 100 % personnalisés',
+  pace: 'Cours du jour et du soir 100 % personnalisés',
+  sessionDuration: 'Planning à votre convenance',
   format: 'Présentiel en salle équipée avec accompagnement pratique',
-  tuitionFee: '99 000 F CFA',
-  registrationFee: '10 000 F CFA',
-  paymentInstallments: 'Paiement en 1, 2 ou 3 tranches',
+  tuitionFee: 'Maîtrisez le digital à moindre coût',
+  registrationFee: 'Inscription ouverte',
+  paymentInstallments: 'Paiement souple en 1, 2 ou 3 tranches',
   paymentNote: 'Possibilité de débuter la formation avant de tout solder.',
 };
 
@@ -165,7 +190,7 @@ export const INCLUDED_BONUSES = [
     id: 'attestation',
     title: 'Attestation de fin de formation',
     description:
-      'Obtenez une attestation officielle valorisant les compétences pratiques acquises durant vos 3 mois à l’Academy.',
+      'Obtenez une attestation officielle valorisant les compétences acquises durant votre formation à l’Academy.',
     iconName: 'Award',
   },
   {
@@ -184,9 +209,9 @@ export const INCLUDED_BONUSES = [
   },
   {
     id: 'stage-garanti',
-    title: '1 mois de stage garanti',
+    title: 'Stage de perfectionnement garanti Web et Digital',
     description:
-      'Bénéficiez d’un mois de mise en pratique encadrée et d’accompagnement sur votre projet après vos 2 mois de cours.',
+      'Bénéficiez d’un stage de perfectionnement garanti Web et Digital pour consolider vos acquis sur des projets concrets en alliant la théorie et la pratique.',
     iconName: 'Briefcase',
   },
 ];
@@ -253,10 +278,9 @@ export const LOCAL_BUSINESS_SCHEMA = {
   name: 'Digital Kartel Academy',
   alternateName: 'DKA — Communauté de Web Entrepreneurs',
   description:
-    'Formations pratiques en 3 mois aux métiers du digital : Marketing Digital, Community Management, E-Commerce, Création de Contenus, Montage Vidéo, Graphisme, Entrepreneuriat Web et Référencement Naturel (SEO).',
+    'Formations de courte et de longue durée aux métiers du digital, monétisables en alliant la théorie et la pratique, avec cours du jour et du soir 100 % personnalisés et stage de perfectionnement garanti Web et Digital.',
   telephone: '+237 654 98 90 61',
   email: 'beaudelairekmg@gmail.com',
-  priceRange: '99 000 F CFA',
   sameAs: [
     'https://wa.me/message/BIWE4C4AECH6L1',
     'https://www.facebook.com/share/1C5eos8Ukn/',

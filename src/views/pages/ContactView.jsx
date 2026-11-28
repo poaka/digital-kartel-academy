@@ -132,10 +132,9 @@ export default function ContactView() {
                 <span>Rappel des modalités</span>
               </div>
               <p className="text-sm text-slate-200 leading-relaxed">
-                Tarif : <strong className="text-white">{TRAINING_MODALITIES.tuitionFee}</strong> (+{' '}
-                <strong className="text-white">{TRAINING_MODALITIES.registrationFee}</strong>{' '}
-                d’inscription). {TRAINING_MODALITIES.paymentInstallments} —{' '}
-                {TRAINING_MODALITIES.paymentNote}
+                <strong className="text-white">{TRAINING_MODALITIES.scheduleHeadline}</strong>.{' '}
+                <strong className="text-white">{TRAINING_MODALITIES.tuitionFee}</strong> —{' '}
+                {TRAINING_MODALITIES.paymentInstallments} ({TRAINING_MODALITIES.paymentNote})
               </p>
             </div>
           </aside>

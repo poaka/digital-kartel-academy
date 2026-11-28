@@ -15,10 +15,12 @@ export default function PricingCard({ showCTA = true }) {
               Fonctionnement &amp; Modalités Officielles
             </span>
             <h3 className="text-2xl md:text-3xl font-extrabold tracking-tight text-white">
-              Un cursus complet de {TRAINING_MODALITIES.totalDuration} orienté pratique
+              {TRAINING_MODALITIES.scheduleHeadline}
             </h3>
             <p className="text-slate-200 text-sm md:text-base leading-relaxed">
-              {TRAINING_MODALITIES.breakdown}. Vous progressez avec des formateurs praticiens sur des projets réels.
+              Des formations de courte et de longue durée directement monétisables en alliant la
+              théorie et la pratique, complétées par un stage de perfectionnement garanti Web et
+              Digital.
             </p>
           </div>
 
@@ -27,10 +29,10 @@ export default function PricingCard({ showCTA = true }) {
               <Clock className="w-5 h-5 text-[#1273C4] shrink-0 mt-0.5" aria-hidden="true" />
               <div>
                 <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold">
-                  Durée du parcours
+                  Durée des parcours
                 </div>
                 <div className="text-sm font-bold text-white mt-0.5">
-                  2 mois cours + 1 mois stage
+                  Formations de courte et de longue durée
                 </div>
               </div>
             </div>
@@ -39,10 +41,10 @@ export default function PricingCard({ showCTA = true }) {
               <Calendar className="w-5 h-5 text-[#1273C4] shrink-0 mt-0.5" aria-hidden="true" />
               <div>
                 <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold">
-                  Rythme hebdomadaire
+                  Planning sur mesure
                 </div>
                 <div className="text-sm font-bold text-white mt-0.5">
-                  {TRAINING_MODALITIES.pace} ({TRAINING_MODALITIES.sessionDuration})
+                  {TRAINING_MODALITIES.pace}
                 </div>
               </div>
             </div>
@@ -77,16 +79,15 @@ export default function PricingCard({ showCTA = true }) {
         <div className="lg:col-span-5 bg-white text-[#0F172A] rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] shadow-sm space-y-6">
           <div className="border-b border-[#E2E8F0] pb-5">
             <span className="text-xs font-bold uppercase tracking-wider text-[#1273C4]">
-              Tarif Officiel Tout Inclus
+              Accès &amp; Conditions Tarifaires
             </span>
-            <div className="mt-2 flex items-baseline gap-2">
-              <span className="text-3xl sm:text-4xl font-extrabold text-[#0A2E5C]">
+            <div className="mt-2">
+              <span className="text-2xl sm:text-3xl font-extrabold text-[#0A2E5C] leading-tight block">
                 {TRAINING_MODALITIES.tuitionFee}
               </span>
             </div>
-            <p className="text-sm font-semibold text-[#475569] mt-1">
-              Frais d’inscription :{' '}
-              <span className="text-[#0F172A]">{TRAINING_MODALITIES.registrationFee}</span>
+            <p className="text-sm font-semibold text-[#475569] mt-2">
+              {TRAINING_MODALITIES.sessionDuration} • {TRAINING_MODALITIES.pace}
             </p>
           </div>
 
@@ -99,7 +100,7 @@ export default function PricingCard({ showCTA = true }) {
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-[#15803D] shrink-0 mt-0.5" aria-hidden="true" />
-              <span>Accès aux 7 modules pratiques du cursus</span>
+              <span>Formation monétisable en alliant la théorie et la pratique</span>
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-[#15803D] shrink-0 mt-0.5" aria-hidden="true" />
@@ -107,7 +108,7 @@ export default function PricingCard({ showCTA = true }) {
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-[#15803D] shrink-0 mt-0.5" aria-hidden="true" />
-              <span>1 mois de stage garanti + Attestation de fin de formation</span>
+              <span>Stage de perfectionnement garanti Web et Digital + Attestation</span>
             </li>
           </ul>
 

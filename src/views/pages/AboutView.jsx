@@ -27,7 +27,7 @@ export default function AboutView() {
       step: '02',
       title: 'Appliquer',
       description:
-        'Passer immédiatement à la pratique sur ordinateur lors de séances de 2h30 à 3h, suivies d’un mois complet de stage garanti et d’accompagnement projet.',
+        'Acquérir un savoir-faire directement monétisable en alliant la théorie et la pratique, avec des cours du jour et du soir 100 % personnalisés suivis d’un stage de perfectionnement garanti Web et Digital.',
     },
     {
       step: '03',
@@ -130,7 +130,7 @@ export default function AboutView() {
               />
               <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] space-y-3">
                 <h3 className="text-lg font-bold text-[#0A2E5C]">
-                  Pourquoi choisir notre parcours de {TRAINING_MODALITIES.totalDuration} ?
+                  Pourquoi choisir nos formations de courte et de longue durée ?
                 </h3>
                 <ul className="space-y-2 text-sm text-[#0F172A]">
                   <li className="flex items-start gap-2.5">
@@ -152,7 +152,10 @@ export default function AboutView() {
                       className="w-4 h-4 text-[#15803D] shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
-                    <span>Stage garanti d’un mois pour consolider vos acquis</span>
+                    <span>
+                      Stage de perfectionnement garanti Web et Digital en alliant la théorie et la
+                      pratique
+                    </span>
                   </li>
                 </ul>
               </div>

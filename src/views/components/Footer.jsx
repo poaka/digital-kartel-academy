@@ -130,7 +130,7 @@ export default function Footer() {
               <div className="inline-flex items-center gap-2 text-xs text-slate-200">
                 <Clock className="w-4 h-4 text-[#1273C4]" aria-hidden="true" />
                 <span>
-                  Cursus {TRAINING_MODALITIES.totalDuration} • {TRAINING_MODALITIES.tuitionFee}
+                  {TRAINING_MODALITIES.totalDuration} • {TRAINING_MODALITIES.tuitionFee}
                 </span>
               </div>
             </div>
